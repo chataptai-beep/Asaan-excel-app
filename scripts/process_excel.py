@@ -189,6 +189,8 @@ def main():
     args = parser.parse_args()
 
     import sys
+import utils.transport
+import utils.session
     print("Copying…", flush=True)
     shutil.copy2(args.input, args.output)
     print("Loading workbook…", flush=True)
